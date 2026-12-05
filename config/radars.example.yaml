@@ -1,0 +1,13 @@
+# Optional context file for a human or an AI agent operating VinylOps (not read by the Python code).
+# What the release watch should open. The Python watcher itself is configured by
+# config/watch.json (sources, filters) and config/artists.json (artists).
+vinyl:
+  reddit:
+    - https://www.reddit.com/r/vinylreleases/new/
+  shops:
+    - https://example-record-shop.com
+  artists_watched:
+    - Example Artist One
+    - Example Artist Two
+  not_an_alert_unless_signed_or_numbered:
+    - Example Artist Three

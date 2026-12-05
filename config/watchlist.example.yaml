@@ -1,0 +1,21 @@
+# Optional context file for a human or an AI agent operating VinylOps (not read by the Python code).
+# Active dossiers. Status must be re-verified live before any action.
+# intent: collection | flip | undecided
+items:
+  - id: example-album
+    artist: Example Artist One
+    title: Example Album
+    street: 2027-01-15            # street date
+    intent: collection
+    target: Coloured variant, store exclusive, numbered
+    notes: "Free-form notes: which variant matters, which shops ship to your country."
+    check_urls:
+      - https://example-record-shop.com/products/example-album
+
+  - id: closed-example
+    artist: Example Artist Three
+    title: Another Album
+    release_id: 1234567           # Discogs release id
+    intent: collection
+    status: closed                # already owned: stop hunting
+    check_urls: []
