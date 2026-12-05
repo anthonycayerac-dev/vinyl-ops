@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Example launchd agent: runs the release watch every 30 minutes.
+     Copy to ~/Library/LaunchAgents/, replace /path/to/vinyl-ops, then:
+     launchctl load ~/Library/LaunchAgents/com.example.vinylops.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.vinylops.watch</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/path/to/vinyl-ops/scripts/run-vinylops.sh</string>
+    <string>watch</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
