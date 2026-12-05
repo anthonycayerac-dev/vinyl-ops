@@ -1,0 +1,6 @@
+{
+  "server": "https://ntfy.sh",
+  "topic": "vinylops-CHANGE-ME-long-random-string",
+  "levels": ["URGENT", "À TRAITER"],
+  "max_per_run": 10
+}

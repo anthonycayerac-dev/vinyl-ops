@@ -1,0 +1,32 @@
+# Optional context file for a human or an AI agent operating VinylOps (not read by the Python code).
+# Source of truth for taste vs holdings. Edit it; never infer taste from Discogs counts.
+username: your_discogs_username
+currency: EUR
+timezone: Europe/Paris
+
+# Volume in the collection is not a ranking of what to hunt.
+holdings_are_not_taste: true
+
+taste:
+  core:                      # fan / hunt priority
+    - Example Artist One
+    - Example Artist Two
+  completist_holdings:       # high counts, heritage: not a hunting style
+    - Example Artist Three
+  current_hunt_aesthetics:
+    - limited colour / signed / numbered variants of core artists
+
+intent_default: collection   # collection | flip; never assume flip
+
+shops:
+  retail_fetch:              # always open the product page; never trust a snippet
+    - example-record-shop.com
+  market:
+    - discogs.com
+    - ebay.com
+
+rules:
+  - Never assert stock or price from a search snippet or a previous conversation.
+  - If live verification failed, say so. Absence from search is not absence from stock.
+  - Before recommending a buy, check for an existing order of the same release.
+  - Distinguish collection vs flip in every go/no-go.

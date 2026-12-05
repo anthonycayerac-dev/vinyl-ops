@@ -1,0 +1,7 @@
+{
+  "watch": [
+    {"name": "Example Artist One", "why": "limited variants / store exclusives", "priority": "hot"},
+    {"name": "Example Artist Two", "why": "core favourite", "priority": "core"},
+    {"name": "Example Artist Three", "why": "already owned, hunt closed", "priority": "closed"}
+  ]
+}

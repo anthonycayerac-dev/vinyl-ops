@@ -1,0 +1,6 @@
+{
+  "webapp_url": "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE",
+  "token": "CHANGE_ME_LONG_RANDOM_TOKEN",
+  "collection": {"id": "YOUR_COLLECTION_SPREADSHEET_ID", "sheet": ""},
+  "orders": {"id": "YOUR_ORDERS_SPREADSHEET_ID", "sheet": "Commandes"}
+}
