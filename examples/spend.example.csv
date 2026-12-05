@@ -1,0 +1,2 @@
+date,source,artist,title,release_id,price_eur,shipping_eur,order_ref,status,release_date,url,note
+2026-01-01,discogs,Example Artist,Example Album,1234567,25.00,5.00,,delivered,,https://www.discogs.com/release/1234567,example row

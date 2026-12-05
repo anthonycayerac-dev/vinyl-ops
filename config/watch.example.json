@@ -1,0 +1,172 @@
+{
+ "include": [
+  "\\bexclusi(ve|f|ve)\\b",
+  "\\bexclu\\b",
+  "\\bsigned\\b",
+  "\\bsign[ée]e?s?\\b",
+  "\\bd[ée]dicac[ée]",
+  "\\bautograph",
+  "\\bnumbered\\b",
+  "\\bnum[ée]rot[ée]",
+  "hand-numbered",
+  "\\blimited to \\d",
+  "\\blimit[ée]e? [àa] \\d",
+  "zoetrope",
+  "picture disc",
+  "test pressing"
+ ],
+ "exclude": [
+  "\\bcd\\b",
+  "cassette",
+  "blu-?ray",
+  "\\bdvd\\b",
+  "t-shirt",
+  "\\btee\\b",
+  "hoodie",
+  "sweatshirt",
+  "poster",
+  "slipmat",
+  "tote",
+  "\\bmerch",
+  "\\bbundle\\b.*\\bshirt",
+  "instore signing session"
+ ],
+ "sources": [
+  {
+   "name": "r/VinylReleases",
+   "kind": "reddit",
+   "subreddit": "VinylReleases"
+  },
+  {
+   "name": "r/VinylDeals",
+   "kind": "reddit",
+   "subreddit": "VinylDeals"
+  },
+  {
+   "name": "r/vinyl",
+   "kind": "reddit",
+   "subreddit": "vinyl",
+   "skip_flair": "haul|find|collection|discussion|question|setup|meme|humou?r|show|help|rant|my ",
+   "require": "pre-?order|release|restock|drop|announce|available|out now|in stock|presale"
+  },
+  {
+   "name": "Blood Records",
+   "kind": "shopify",
+   "url": "https://blood-records.co.uk"
+  },
+  {
+   "name": "Vertigo Vinyl",
+   "kind": "shopify",
+   "url": "https://vertigovinyl.com",
+   "paths": [
+    "/products.json",
+    "/collections/vv-exclusives/products.json"
+   ],
+   "atom_fallback": "/collections/vv-exclusives.atom"
+  },
+  {
+   "name": "Newbury Comics",
+   "kind": "shopify",
+   "url": "https://www.newburycomics.com",
+   "paths": [
+    "/collections/exclusive-vinyl/products.json"
+   ]
+  },
+  {
+   "name": "Turntable Lab",
+   "kind": "shopify",
+   "url": "https://www.turntablelab.com",
+   "paths": [
+    "/products.json",
+    "/collections/turntable-lab-exclusive-vinyl-pressings/products.json"
+   ],
+   "use_tags": true,
+   "always_flag": "vinyl|\\blp\\b|\\b2lp\\b|7\"|12\"|^_music"
+  },
+  {
+   "name": "Craft Recordings",
+   "kind": "shopify",
+   "url": "https://craftrecordings.com"
+  },
+  {
+   "name": "Waxwork",
+   "kind": "shopify",
+   "url": "https://waxworkrecords.com"
+  },
+  {
+   "name": "Light in the Attic",
+   "kind": "shopify",
+   "url": "https://lightintheattic.net",
+   "paths": [
+    "/collections/all/products.json"
+   ]
+  },
+  {
+   "name": "Assai",
+   "kind": "shopify",
+   "url": "https://assairecords.com"
+  },
+  {
+   "name": "Laced Records",
+   "kind": "shopify",
+   "url": "https://www.lacedrecords.co"
+  },
+  {
+   "name": "Music On Vinyl",
+   "kind": "shopify",
+   "url": "https://musiconvinyl.com",
+   "paths": [
+    "/collections/all/products.json"
+   ]
+  },
+  {
+   "name": "Sacred Bones",
+   "kind": "shopify",
+   "url": "https://www.sacredbonesrecords.com"
+  },
+  {
+   "name": "Mondo",
+   "kind": "shopify",
+   "url": "https://mondoshop.com",
+   "paths": [
+    "/collections/music/products.json"
+   ]
+  },
+  {
+   "name": "Vinyl Collector Store",
+   "kind": "shopify",
+   "url": "https://vinylcollector.store",
+   "paths": [
+    "/products.json",
+    "/collections/nouveautes/products.json"
+   ]
+  },
+  {
+   "name": "Rarewaves",
+   "kind": "shopify",
+   "url": "https://www.rarewaves.com"
+  },
+  {
+   "name": "Drift Records",
+   "kind": "shopify",
+   "url": "https://www.driftrecords.com"
+  },
+  {
+   "name": "Crash Records",
+   "kind": "shopify",
+   "url": "https://www.crashrecords.co.uk"
+  },
+  {
+   "name": "Sister Ray",
+   "kind": "shopify",
+   "url": "https://www.sisterray.co.uk"
+  }
+ ],
+ "priority": [
+  "\\bdinked\\b",
+  "ttl exclusive",
+  "turntable lab exclusive",
+  "vinyl me please",
+  "\\bvmp\\b"
+ ]
+}
